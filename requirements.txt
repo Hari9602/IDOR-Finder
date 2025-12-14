@@ -1,0 +1,43 @@
+# Core HTTP and Async Libraries
+aiohttp==3.9.1
+asyncio==3.4.3
+requests==2.31.0
+
+# Web Scraping and Parsing
+beautifulsoup4==4.12.2
+lxml==4.9.3
+
+# Browser Automation (for JavaScript-heavy sites)
+selenium==4.15.2
+playwright==1.40.0
+webdriver-manager==4.0.1
+
+# Authentication and Security
+PyJWT==2.8.0
+cryptography==41.0.7
+
+# CLI Framework
+click==8.1.7
+colorama==0.4.6
+rich==13.7.0
+
+# GUI Framework
+customtkinter==5.2.1
+pillow==10.1.0
+
+# Configuration Management
+PyYAML==6.0.1
+python-dotenv==1.0.0
+
+# Logging and Monitoring
+loguru==0.7.2
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+
+# Utilities
+tqdm==4.66.1
+urllib3==2.1.0
+validators==0.22.0
